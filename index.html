@@ -13,9 +13,7 @@
    COLOUR branco, verde #00a05a, azul #0a5cff, vermelho #e6261f, âmbar #ffb400, roxo #7b3fe4, preto
    TYPE Figtree 800 + Figtree
    LAYOUT título e números no topo, mapa largo; cada projeto com texto e tela grande */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--soft:light-dark(#5a626d,#a4adb9);--rule:light-dark(#e3e6ea,#262c35);--panel:light-dark(#f5f6f8,#161b22);--g:#00a05a;--b:#0a5cff;--r:#e6261f;--a:#ffb400;--p:#7b3fe4}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root,:root[data-theme]{color-scheme:dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--soft:light-dark(#5a626d,#a4adb9);--rule:light-dark(#e3e6ea,#262c35);--panel:light-dark(#f5f6f8,#161b22);--g:#00a05a;--b:#0a5cff;--r:#e6261f;--a:#ffb400;--p:#7b3fe4}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
 .band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
@@ -24,7 +22,7 @@ h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:
 h2{font-size:clamp(26px,3.2vw,34px);line-height:1.1;letter-spacing:-.02em;margin:0 0 10px;font-weight:800}
 h3{font-size:18px;margin:20px 0 6px}
 p{margin:0 0 12px;max-width:68ch}
-a{color:var(--b)}
+a{color:#6ea8ff}
 .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
 .lead{font-size:18px;color:var(--soft)}
 .links{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600;margin-top:10px}
